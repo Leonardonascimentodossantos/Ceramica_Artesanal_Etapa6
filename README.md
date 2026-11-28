@@ -123,7 +123,7 @@ src/
 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/seuusuario/ceramica-artesanal-app.git
+git clone https://github.com/Leonardonascimentodossantos/Ceramica_Artesanal_Etapa6.git
 ```
 
 2. Abrir o projeto no NetBeans
